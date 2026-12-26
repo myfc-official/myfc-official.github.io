@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MyFC 공식 유튜브 아카이브 — 보험 상담, 사람부터</title>
-<meta name="description" content="MyFC 공식 유튜브(@myfc_official) 전편 26편을 시리즈별로 검색·시청하는 아카이브. 실사드라마·애니메이션·모션웹툰·서비스 안내.">
+<meta name="description" content="MyFC 공식 유튜브(@myfc_official) 전편 23편을 시리즈별로 검색·시청하는 아카이브. 브랜드광고·서비스광고·실사드라마·애니메이션 드라마.">
 <style>
 :root{
   --bg:#F4F6FB;--surface:#FFFFFF;--fill:#EEF1F7;--border:#E2E8F0;
   --text:#111827;--muted:#64748B;--sub:#334155;
   --indigo:#4338CA;--indigo-soft:#EEF2FF;--accent:#111827;--on-accent:#FFFFFF;
   --drama:#BE123C;--drama-bg:#FFF1F2;--ani:#1D4ED8;--ani-bg:#EFF6FF;
-  --web:#6D28D9;--web-bg:#F5F3FF;--info:#0F766E;--info-bg:#F0FDFA;
+  --brand:#4338CA;--brand-bg:#EEF2FF;--service:#0F766E;--service-bg:#F0FDFA;
 }
 @media (prefers-color-scheme:dark){
   :root{
@@ -19,7 +19,7 @@
     --text:#F8FAFC;--muted:#94A3B8;--sub:#CBD5E1;
     --indigo:#818CF8;--indigo-soft:#1E1B4B;--accent:#F8FAFC;--on-accent:#0B1020;
     --drama:#FB7185;--drama-bg:#3B0F1A;--ani:#93C5FD;--ani-bg:#13203A;
-    --web:#C4B5FD;--web-bg:#211442;--info:#5EEAD4;--info-bg:#0F2625;
+    --brand:#A5B4FC;--brand-bg:#1E1B4B;--service:#5EEAD4;--service-bg:#0F2625;
   }
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
@@ -66,10 +66,10 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard",-a
 .vid-kind{position:absolute;left:9px;top:9px;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(15,23,42,.78);color:#fff;backdrop-filter:blur(4px);}
 .vid-body{padding:12px 13px 14px;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:8px;}
 .cat-pill{display:inline-block;font-size:11px;font-weight:800;padding:2.5px 8px;border-radius:999px;width:fit-content;}
+.cat-brand{background:var(--brand-bg);color:var(--brand);}
+.cat-service{background:var(--service-bg);color:var(--service);}
 .cat-drama{background:var(--drama-bg);color:var(--drama);}
 .cat-ani{background:var(--ani-bg);color:var(--ani);}
-.cat-web{background:var(--web-bg);color:var(--web);}
-.cat-info{background:var(--info-bg);color:var(--info);}
 .vid-title{font-size:14px;font-weight:800;line-height:1.38;margin-top:4px;color:var(--text);}
 .vid-cta{font-size:12px;font-weight:800;color:var(--indigo);}
 .empty{text-align:center;padding:36px 16px;color:var(--muted);font-size:14px;font-weight:700;grid-column:1/-1;}
@@ -105,10 +105,10 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard",-a
   <header class="hero">
     <div class="hero-top">
       <img class="hero-logo" src="myfc-logo-white.png" alt="MyFC 공식 CI">
-      <span class="hero-badge">공식 아카이브 · 26편</span>
+      <span class="hero-badge">공식 아카이브 · 23편</span>
     </div>
     <h1>보험 상담, 사람부터 — MyFC 공식 영상</h1>
-    <p>실사드라마·애니메이션·모션웹툰 시리즈부터 서비스·보험IN·지식재산권 안내까지, @myfc_official 전편 26편을 한곳에서 검색하고 시청하세요.</p>
+    <p>브랜드광고·서비스광고부터 실사드라마·애니메이션 드라마까지, @myfc_official 전편 23편을 한곳에서 검색하고 시청하세요.</p>
     <div class="hero-links">
       <a class="hero-btn primary" href="https://www.myfc.co.kr/" target="_blank" rel="noopener">MyFC 설계사 찾기 ›</a>
       <a class="hero-btn ghost" href="https://portal.myfc.co.kr/" target="_blank" rel="noopener">설계사 업무 포털</a>
@@ -131,18 +131,18 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard",-a
 
   <div class="controls">
     <div class="tabs" id="tabs">
-      <button type="button" class="tab active" data-cat="all">전체 (26)</button>
+      <button type="button" class="tab active" data-cat="all">전체 (23)</button>
+      <button type="button" class="tab" data-cat="brand">브랜드광고 (5)</button>
+      <button type="button" class="tab" data-cat="service">서비스광고 (8)</button>
       <button type="button" class="tab" data-cat="drama">실사드라마 (4)</button>
-      <button type="button" class="tab" data-cat="ani">애니메이션 (6)</button>
-      <button type="button" class="tab" data-cat="web">모션웹툰 (3)</button>
-      <button type="button" class="tab" data-cat="info">서비스·브랜드 (13)</button>
+      <button type="button" class="tab" data-cat="ani">애니메이션 드라마 (6)</button>
     </div>
     <div class="search-box">
       <input type="search" id="q" placeholder="제목·화수·키워드 검색...">
     </div>
   </div>
 
-  <div class="count-line" id="count">총 26편 표시 중</div>
+  <div class="count-line" id="count">총 23편 표시 중</div>
   <div class="grid" id="grid"></div>
 
   <footer class="promo-wrap">
@@ -181,42 +181,39 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard",-a
 
 <script>
 const VIDEOS = [
-  { id: "zO1hhZMgPZ8", cat: "ani", kind: "본편", title: "[애니메이션] 사람을 만나는 일 1~4화 몰아보기 | 최고의 설계사에게" },
-  { id: "ZFb9pzPh6jM", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 1~3화 이어보기 | 내 번호를 저장한 부지점장" },
-  { id: "xCAMWda7ruM", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 1화 | 수익 다음의 질문" },
-  { id: "9dahSk6ztq0", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
-  { id: "wIlFZJpSbI4", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
-  { id: "NNgGzMV2Ifg", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 4화 | 최고의 설계사에게" },
+  { id: "8x7l7hGIkwg", cat: "brand", kind: "Shorts", title: "떡볶이도 후기부터, 보험 상담도 사람부터 | MyFC" },
+  { id: "iqr6mJt_UhM", cat: "brand", kind: "Shorts", title: "자동차도 날아다니는데, 설계사는 소개로만? | MyFC" },
+  { id: "2_RJaNBe5yQ", cat: "brand", kind: "Shorts", title: "보험 상담, 또 가입하라고 할까? | 상담 전 사람과 후기부터, MyFC" },
+  { id: "sQ_wQxel9oc", cat: "brand", kind: "Shorts", title: "보험 상담, 내가 고르는 사람에게 | MyFC" },
+  { id: "9aLAXUfsgGI", cat: "brand", kind: "Shorts", title: "제가 먼저 연락드릴게요 | MyFC" },
+
+  { id: "AB3SX6-NkVM", cat: "service", kind: "Shorts", title: "5,085번 열린 프로필 | MyFC" },
+  { id: "NHschb3neDs", cat: "service", kind: "Shorts", title: "누적 조회수 1,103회, 상담 후기에 담긴 이야기 | MyFC" },
+  { id: "6TpgnkXvWC0", cat: "service", kind: "Shorts", title: "명함 뒤에 QR이 하나 더 있습니다 | MyFC" },
+  { id: "aC58dM5FIcE", cat: "service", kind: "Shorts", title: "보험 궁금한 건, 어디에 물어보지? | MyFC 보험IN" },
+  { id: "yMKPKL-P4Zg", cat: "service", kind: "Shorts", title: "상담할 사람, 직접 살펴보고 고르세요 | MyFC" },
+  { id: "qk5qh_NJyi4", cat: "service", kind: "Shorts", title: "상담할 사람을 찾을 때, 소통 방식도 살펴보세요 | MyFC" },
+  { id: "tt9VvdTq3RQ", cat: "service", kind: "Shorts", title: "상담 전에 프로필과 후기부터 | MyFC" },
+  { id: "B4UD-l1PFMQ", cat: "service", kind: "Shorts", title: "MyFC 지식재산권 보호에 관한 안내 | 등록특허 2건 · 출원 4건" },
 
   { id: "q6t-UKpo4iQ", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 1화 | 수익 다음의 질문" },
   { id: "1o1ZovZ3ujw", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
   { id: "RCYsUQpiUkU", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
   { id: "xquvX_Q2S84", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 4화 | 최고의 설계사에게" },
 
-  { id: "pLD9omTqAQU", cat: "web", kind: "Shorts", title: "[모션웹툰] 사람을 만나는 일 1화 | 수익 다음의 질문" },
-  { id: "0p6GbtMlEBQ", cat: "web", kind: "Shorts", title: "[모션웹툰] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
-  { id: "ux_vaR3IQL4", cat: "web", kind: "Shorts", title: "[모션웹툰] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
-
-  { id: "9aLAXUfsgGI", cat: "info", kind: "Shorts", title: "제가 먼저 연락드릴게요 | MyFC" },
-  { id: "6TpgnkXvWC0", cat: "info", kind: "Shorts", title: "명함 뒤에 QR이 하나 더 있습니다 | MyFC" },
-  { id: "AB3SX6-NkVM", cat: "info", kind: "Shorts", title: "5,085번 열린 프로필 | MyFC" },
-  { id: "B4UD-l1PFMQ", cat: "info", kind: "Shorts", title: "MyFC 지식재산권 보호에 관한 안내 | 등록특허 2건 · 출원 4건" },
-  { id: "8x7l7hGIkwg", cat: "info", kind: "Shorts", title: "떡볶이도 후기부터, 보험 상담도 사람부터 | MyFC" },
-  { id: "yMKPKL-P4Zg", cat: "info", kind: "Shorts", title: "상담할 사람, 직접 살펴보고 고르세요 | MyFC" },
-  { id: "qk5qh_NJyi4", cat: "info", kind: "Shorts", title: "상담할 사람을 찾을 때, 소통 방식도 살펴보세요 | MyFC" },
-  { id: "sQ_wQxel9oc", cat: "info", kind: "Shorts", title: "보험 상담, 내가 고르는 사람에게 | MyFC" },
-  { id: "NHschb3neDs", cat: "info", kind: "Shorts", title: "누적 조회수 1,103회, 상담 후기에 담긴 이야기 | MyFC" },
-  { id: "iqr6mJt_UhM", cat: "info", kind: "Shorts", title: "자동차도 날아다니는데, 설계사는 소개로만? | MyFC" },
-  { id: "tt9VvdTq3RQ", cat: "info", kind: "Shorts", title: "상담 전에 프로필과 후기부터 | MyFC" },
-  { id: "aC58dM5FIcE", cat: "info", kind: "Shorts", title: "보험 궁금한 건, 어디에 물어보지? | MyFC 보험IN" },
-  { id: "2_RJaNBe5yQ", cat: "info", kind: "Shorts", title: "보험 상담, 또 가입하라고 할까? | 상담 전 사람과 후기부터, MyFC" }
+  { id: "zO1hhZMgPZ8", cat: "ani", kind: "본편", title: "[애니메이션] 사람을 만나는 일 1~4화 몰아보기 | 최고의 설계사에게" },
+  { id: "ZFb9pzPh6jM", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 1~3화 이어보기 | 내 번호를 저장한 부지점장" },
+  { id: "xCAMWda7ruM", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 1화 | 수익 다음의 질문" },
+  { id: "9dahSk6ztq0", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
+  { id: "wIlFZJpSbI4", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
+  { id: "NNgGzMV2Ifg", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 4화 | 최고의 설계사에게" }
 ];
 
 const CAT_META = {
+  brand: { label: "브랜드광고", cls: "cat-brand" },
+  service: { label: "서비스광고", cls: "cat-service" },
   drama: { label: "실사드라마", cls: "cat-drama" },
-  ani: { label: "애니메이션", cls: "cat-ani" },
-  web: { label: "모션웹툰", cls: "cat-web" },
-  info: { label: "서비스·브랜드", cls: "cat-info" }
+  ani: { label: "애니메이션 드라마", cls: "cat-ani" }
 };
 
 let activeCat = "all";
