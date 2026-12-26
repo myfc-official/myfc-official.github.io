@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MyFC 공식 유튜브 아카이브 — 보험 상담, 사람부터</title>
+<meta name="description" content="MyFC 공식 유튜브(@myfc_official) 전편 26편을 시리즈별로 검색·시청하는 아카이브. 실사드라마·애니메이션·모션웹툰·서비스 안내.">
+<style>
+:root{
+  --bg:#F4F6FB;--surface:#FFFFFF;--fill:#EEF1F7;--border:#E2E8F0;
+  --text:#111827;--muted:#64748B;--sub:#334155;
+  --indigo:#4338CA;--indigo-soft:#EEF2FF;--accent:#111827;--on-accent:#FFFFFF;
+  --drama:#BE123C;--drama-bg:#FFF1F2;--ani:#1D4ED8;--ani-bg:#EFF6FF;
+  --web:#6D28D9;--web-bg:#F5F3FF;--info:#0F766E;--info-bg:#F0FDFA;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#0B1020;--surface:#131A2E;--fill:#1C2540;--border:#2A3555;
+    --text:#F8FAFC;--muted:#94A3B8;--sub:#CBD5E1;
+    --indigo:#818CF8;--indigo-soft:#1E1B4B;--accent:#F8FAFC;--on-accent:#0B1020;
+    --drama:#FB7185;--drama-bg:#3B0F1A;--ani:#93C5FD;--ani-bg:#13203A;
+    --web:#C4B5FD;--web-bg:#211442;--info:#5EEAD4;--info-bg:#0F2625;
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;line-height:1.45;}
+.wrap{max-width:1040px;margin:0 auto;padding:18px 16px 48px;}
+
+.hero{background:linear-gradient(135deg,#1E1B4B 0%,#312E81 55%,#4C1D95 100%);color:#fff;border-radius:24px;padding:24px 22px;box-shadow:0 16px 36px rgba(30,27,75,.24);margin-bottom:14px;}
+.hero-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}
+.hero-logo{height:34px;width:auto;display:block;border-radius:6px;}
+.hero-badge{padding:5px 12px;border-radius:999px;background:#10B981;color:#fff;font-size:12px;font-weight:800;white-space:nowrap;}
+.hero h1{margin:14px 0 6px;font-size:clamp(22px,4.5vw,32px);font-weight:800;letter-spacing:-.025em;line-height:1.25;}
+.hero p{margin:0;font-size:14.5px;opacity:.9;max-width:680px;line-height:1.5;}
+.hero-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;}
+.hero-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:12px;font-size:13px;font-weight:800;text-decoration:none;transition:transform .12s;}
+.hero-btn:active{transform:scale(.98);}
+.hero-btn.primary{background:#fff;color:#1E1B4B;}
+.hero-btn.ghost{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.26);}
+
+.featured{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;align-items:center;background:var(--surface);border:1.5px solid var(--border);border-radius:22px;padding:16px;margin-bottom:16px;text-decoration:none;color:inherit;transition:box-shadow .15s,border-color .15s;}
+.featured:hover{border-color:var(--indigo);box-shadow:0 12px 28px rgba(67,56,202,.12);}
+@media(max-width:720px){.featured{grid-template-columns:1fr;gap:12px;}}
+.feat-thumb{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#0F172A;}
+.feat-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+.feat-tag{display:inline-block;font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;background:var(--ani-bg);color:var(--ani);margin-bottom:8px;}
+.feat-title{font-size:clamp(18px,3vw,22px);font-weight:800;letter-spacing:-.02em;margin:0 0 8px;line-height:1.3;}
+.feat-desc{font-size:13.5px;color:var(--sub);margin:0 0 12px;line-height:1.5;}
+.feat-cta{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:12px;background:var(--accent);color:var(--on-accent);font-size:13px;font-weight:800;}
+
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px;}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px;min-width:0;-webkit-overflow-scrolling:touch;}
+.tabs::-webkit-scrollbar{display:none;}
+.tab{flex:none;border:1px solid var(--border);background:var(--surface);color:var(--sub);font-size:13px;font-weight:800;padding:9px 14px;border-radius:999px;cursor:pointer;white-space:nowrap;}
+.tab.active{background:var(--indigo);color:#fff;border-color:var(--indigo);}
+.search-box{flex:1 1 220px;max-width:300px;}
+.search-box input{width:100%;height:40px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);border-radius:12px;padding:0 13px;font-size:13.5px;outline:none;}
+.search-box input:focus{border-color:var(--indigo);}
+
+.count-line{font-size:13px;font-weight:700;color:var(--muted);margin:0 2px 12px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:13px;}
+.vid-card{background:var(--surface);border:1px solid var(--border);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .12s,border-color .15s,box-shadow .15s;}
+.vid-card:hover{transform:translateY(-2px);border-color:var(--indigo);box-shadow:0 10px 22px rgba(15,23,42,.08);}
+.vid-thumb{position:relative;aspect-ratio:16/9;background:#0F172A;overflow:hidden;}
+.vid-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+.vid-kind{position:absolute;left:9px;top:9px;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px;background:rgba(15,23,42,.78);color:#fff;backdrop-filter:blur(4px);}
+.vid-body{padding:12px 13px 14px;display:flex;flex-direction:column;flex:1;justify-content:space-between;gap:8px;}
+.cat-pill{display:inline-block;font-size:11px;font-weight:800;padding:2.5px 8px;border-radius:999px;width:fit-content;}
+.cat-drama{background:var(--drama-bg);color:var(--drama);}
+.cat-ani{background:var(--ani-bg);color:var(--ani);}
+.cat-web{background:var(--web-bg);color:var(--web);}
+.cat-info{background:var(--info-bg);color:var(--info);}
+.vid-title{font-size:14px;font-weight:800;line-height:1.38;margin-top:4px;color:var(--text);}
+.vid-cta{font-size:12px;font-weight:800;color:var(--indigo);}
+.empty{text-align:center;padding:36px 16px;color:var(--muted);font-size:14px;font-weight:700;grid-column:1/-1;}
+
+.promo-wrap{margin-top:26px;padding:2px;border-radius:22px;background:linear-gradient(135deg,#4338CA 0%,#6366F1 48%,#A78BFA 100%);box-shadow:0 10px 24px rgba(67,56,202,.14);}
+.promo-inner{background:var(--surface);border-radius:20px;padding:20px 18px;}
+.promo-ci-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:4px;}
+.promo-title{font-size:17.5px;font-weight:800;letter-spacing:-.02em;}
+.promo-ci{height:30px;width:auto;display:block;}
+.ci-dark{display:none;}
+@media (prefers-color-scheme:dark){.ci-light{display:none;}.ci-dark{display:block;}}
+.promo-sub{font-size:13.5px;color:var(--sub);margin:4px 0 14px;}
+.ch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;}
+.ch-link{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;border-radius:15px;border:1.5px solid var(--border);text-decoration:none;}
+.ch-name{font-size:15px;font-weight:800;}
+.ch-desc{font-size:12.5px;margin-top:3px;line-height:1.35;}
+.ch-cta{font-size:12px;font-weight:800;padding:6px 10px;border-radius:10px;white-space:nowrap;}
+.ch-myfc{background:#EFF6FF;border-color:#93C5FD;}.ch-myfc .ch-name{color:#1E3A8A;}.ch-myfc .ch-desc{color:#1E40AF;}.ch-myfc .ch-cta{background:#2563EB;color:#fff;}
+.ch-rich{background:#F1F5F9;border-color:#CBD5E1;}.ch-rich .ch-name{color:#0F172A;}.ch-rich .ch-desc{color:#1E293B;}.ch-rich .ch-cta{background:#0F172A;color:#FCD34D;}
+.ch-radio{background:#F0FDFA;border-color:#5EEAD4;}.ch-radio .ch-name{color:#115E59;}.ch-radio .ch-desc{color:#134E4A;}.ch-radio .ch-cta{background:#0F766E;color:#fff;}
+.ch-shop{background:#FFF4EE;border-color:#FDBA74;}.ch-shop .ch-name{color:#9A3412;}.ch-shop .ch-desc{color:#7C2D12;}.ch-shop .ch-cta{background:#EA580C;color:#fff;}
+@media (prefers-color-scheme:dark){
+  .ch-myfc{background:#13203A;border-color:#2563EB;}.ch-myfc .ch-name{color:#93C5FD;}.ch-myfc .ch-desc{color:#DBEAFE;}
+  .ch-rich{background:#172033;border-color:#475569;}.ch-rich .ch-name{color:#FDE68A;}.ch-rich .ch-desc{color:#E2E8F0;}
+  .ch-radio{background:#0F2625;border-color:#0F766E;}.ch-radio .ch-name{color:#5EEAD4;}.ch-radio .ch-desc{color:#CCFBF1;}
+  .ch-shop{background:#2C1A12;border-color:#9A3412;}.ch-shop .ch-name{color:#FDBA74;}.ch-shop .ch-desc{color:#FFEDD5;}
+}
+.foot-note{font-size:12px;color:var(--muted);text-align:center;margin-top:16px;line-height:1.55;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <img class="hero-logo" src="myfc-logo-white.png" alt="MyFC 공식 CI">
+      <span class="hero-badge">공식 아카이브 · 26편</span>
+    </div>
+    <h1>보험 상담, 사람부터 — MyFC 공식 영상</h1>
+    <p>실사드라마·애니메이션·모션웹툰 시리즈부터 서비스·보험IN·지식재산권 안내까지, @myfc_official 전편 26편을 한곳에서 검색하고 시청하세요.</p>
+    <div class="hero-links">
+      <a class="hero-btn primary" href="https://www.myfc.co.kr/" target="_blank" rel="noopener">MyFC 설계사 찾기 ›</a>
+      <a class="hero-btn ghost" href="https://portal.myfc.co.kr/" target="_blank" rel="noopener">설계사 업무 포털</a>
+      <a class="hero-btn ghost" href="https://claim.myfc.co.kr/" target="_blank" rel="noopener">보험금 청구 문서 작성</a>
+      <a class="hero-btn ghost" href="https://www.youtube.com/@myfc_official" target="_blank" rel="noopener">YouTube 구독 ›</a>
+    </div>
+  </header>
+
+  <a class="featured" href="https://www.youtube.com/watch?v=zO1hhZMgPZ8" target="_blank" rel="noopener">
+    <div class="feat-thumb">
+      <img src="https://i.ytimg.com/vi/zO1hhZMgPZ8/hqdefault.jpg" alt="[애니메이션] 사람을 만나는 일 1~4화 몰아보기 | 최고의 설계사에게">
+    </div>
+    <div>
+      <span class="feat-tag">대표 몰아보기 · 애니메이션</span>
+      <h2 class="feat-title">[애니메이션] 사람을 만나는 일 1~4화 몰아보기 | 최고의 설계사에게</h2>
+      <p class="feat-desc">수익 다음의 질문, 처음 들은 네 글자, 내 번호를 저장한 부지점장, 최고의 설계사에게까지 — 전 4화를 한 편으로 이어 보세요.</p>
+      <span class="feat-cta">YouTube에서 바로 보기 ›</span>
+    </div>
+  </a>
+
+  <div class="controls">
+    <div class="tabs" id="tabs">
+      <button type="button" class="tab active" data-cat="all">전체 (26)</button>
+      <button type="button" class="tab" data-cat="drama">실사드라마 (4)</button>
+      <button type="button" class="tab" data-cat="ani">애니메이션 (6)</button>
+      <button type="button" class="tab" data-cat="web">모션웹툰 (3)</button>
+      <button type="button" class="tab" data-cat="info">서비스·브랜드 (13)</button>
+    </div>
+    <div class="search-box">
+      <input type="search" id="q" placeholder="제목·화수·키워드 검색...">
+    </div>
+  </div>
+
+  <div class="count-line" id="count">총 26편 표시 중</div>
+  <div class="grid" id="grid"></div>
+
+  <footer class="promo-wrap">
+    <div class="promo-inner">
+      <div class="promo-ci-row">
+        <div class="promo-title">더리치랩(주)가 함께 운영합니다</div>
+        <img class="promo-ci ci-light" src="richlab-ci.png" alt="더리치랩(주) CI">
+        <img class="promo-ci ci-dark" src="richlab-ci-white.png" alt="더리치랩(주) CI">
+      </div>
+      <div class="promo-sub">보험·생활금융·특가 정보를 한곳에서 모아 보세요.</div>
+      <div class="ch-grid">
+        <a class="ch-link ch-myfc" href="https://www.myfc.co.kr/" target="_blank" rel="noopener">
+          <div><div class="ch-name">MyFC</div><div class="ch-desc">정보 돌려쓰기 없이, 내가 고른 설계사 한 분만!</div></div>
+          <span class="ch-cta">상담 ›</span>
+        </a>
+        <a class="ch-link ch-rich" href="https://dailyshoplab.github.io/100ukbooja/" target="_blank" rel="noopener">
+          <div><div class="ch-name">100억 부자</div><div class="ch-desc">연금·건보료·세금, 1분 숫자 정리</div></div>
+          <span class="ch-cta">보기 ›</span>
+        </a>
+        <a class="ch-link ch-radio" href="https://dailysalesradio.github.io/" target="_blank" rel="noopener">
+          <div><div class="ch-name">날마다 영업 라디오</div><div class="ch-desc">설계사 보상·분쟁 사례 검색·듣기</div></div>
+          <span class="ch-cta">듣기 ›</span>
+        </a>
+        <a class="ch-link ch-shop" href="https://dailyshoplab.github.io/links/" target="_blank" rel="noopener">
+          <div><div class="ch-name">데일리 샵 랩</div><div class="ch-desc">휴지·세제·생활용품 오늘 특가</div></div>
+          <span class="ch-cta">특가 ›</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <div class="foot-note">
+    콘텐츠는 일반적인 정보와 서비스 이용 안내입니다. 개인별 보장·가입·해지·보험금 지급 여부는 개별 조건과 보험사 기준에 따라 확인해야 합니다.<br>
+    © 2026 TheRichLab Corp. · 서울특별시 강남구 테헤란로 507, 8층 131호 · help@myfc.co.kr · 010-8296-1053
+  </div>
+</div>
+
+<script>
+const VIDEOS = [
+  { id: "zO1hhZMgPZ8", cat: "ani", kind: "본편", title: "[애니메이션] 사람을 만나는 일 1~4화 몰아보기 | 최고의 설계사에게" },
+  { id: "ZFb9pzPh6jM", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 1~3화 이어보기 | 내 번호를 저장한 부지점장" },
+  { id: "xCAMWda7ruM", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 1화 | 수익 다음의 질문" },
+  { id: "9dahSk6ztq0", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
+  { id: "wIlFZJpSbI4", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
+  { id: "NNgGzMV2Ifg", cat: "ani", kind: "Shorts", title: "[애니메이션] 사람을 만나는 일 4화 | 최고의 설계사에게" },
+
+  { id: "q6t-UKpo4iQ", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 1화 | 수익 다음의 질문" },
+  { id: "1o1ZovZ3ujw", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
+  { id: "RCYsUQpiUkU", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
+  { id: "xquvX_Q2S84", cat: "drama", kind: "Shorts", title: "[실사드라마] 사람을 만나는 일 4화 | 최고의 설계사에게" },
+
+  { id: "pLD9omTqAQU", cat: "web", kind: "Shorts", title: "[모션웹툰] 사람을 만나는 일 1화 | 수익 다음의 질문" },
+  { id: "0p6GbtMlEBQ", cat: "web", kind: "Shorts", title: "[모션웹툰] 사람을 만나는 일 2화 | 처음 들은 네 글자" },
+  { id: "ux_vaR3IQL4", cat: "web", kind: "Shorts", title: "[모션웹툰] 사람을 만나는 일 3화 | 내 번호를 저장한 부지점장" },
+
+  { id: "9aLAXUfsgGI", cat: "info", kind: "Shorts", title: "제가 먼저 연락드릴게요 | MyFC" },
+  { id: "6TpgnkXvWC0", cat: "info", kind: "Shorts", title: "명함 뒤에 QR이 하나 더 있습니다 | MyFC" },
+  { id: "AB3SX6-NkVM", cat: "info", kind: "Shorts", title: "5,085번 열린 프로필 | MyFC" },
+  { id: "B4UD-l1PFMQ", cat: "info", kind: "Shorts", title: "MyFC 지식재산권 보호에 관한 안내 | 등록특허 2건 · 출원 4건" },
+  { id: "8x7l7hGIkwg", cat: "info", kind: "Shorts", title: "떡볶이도 후기부터, 보험 상담도 사람부터 | MyFC" },
+  { id: "yMKPKL-P4Zg", cat: "info", kind: "Shorts", title: "상담할 사람, 직접 살펴보고 고르세요 | MyFC" },
+  { id: "qk5qh_NJyi4", cat: "info", kind: "Shorts", title: "상담할 사람을 찾을 때, 소통 방식도 살펴보세요 | MyFC" },
+  { id: "sQ_wQxel9oc", cat: "info", kind: "Shorts", title: "보험 상담, 내가 고르는 사람에게 | MyFC" },
+  { id: "NHschb3neDs", cat: "info", kind: "Shorts", title: "누적 조회수 1,103회, 상담 후기에 담긴 이야기 | MyFC" },
+  { id: "iqr6mJt_UhM", cat: "info", kind: "Shorts", title: "자동차도 날아다니는데, 설계사는 소개로만? | MyFC" },
+  { id: "tt9VvdTq3RQ", cat: "info", kind: "Shorts", title: "상담 전에 프로필과 후기부터 | MyFC" },
+  { id: "aC58dM5FIcE", cat: "info", kind: "Shorts", title: "보험 궁금한 건, 어디에 물어보지? | MyFC 보험IN" },
+  { id: "2_RJaNBe5yQ", cat: "info", kind: "Shorts", title: "보험 상담, 또 가입하라고 할까? | 상담 전 사람과 후기부터, MyFC" }
+];
+
+const CAT_META = {
+  drama: { label: "실사드라마", cls: "cat-drama" },
+  ani: { label: "애니메이션", cls: "cat-ani" },
+  web: { label: "모션웹툰", cls: "cat-web" },
+  info: { label: "서비스·브랜드", cls: "cat-info" }
+};
+
+let activeCat = "all";
+const grid = document.getElementById("grid");
+const countEl = document.getElementById("count");
+const qEl = document.getElementById("q");
+
+function render(){
+  const q = qEl.value.trim().toLowerCase();
+  const list = VIDEOS.filter(v => {
+    const okC = activeCat === "all" || v.cat === activeCat;
+    const okQ = !q || v.title.toLowerCase().includes(q) || CAT_META[v.cat].label.includes(q);
+    return okC && okQ;
+  });
+  countEl.textContent = `총 ${list.length}편 표시 중`;
+  if (!list.length) {
+    grid.innerHTML = `<div class="empty">검색 결과가 없어요. 다른 키워드를 입력해 보세요.</div>`;
+    return;
+  }
+  grid.innerHTML = list.map(v => {
+    const m = CAT_META[v.cat];
+    const url = v.kind === "Shorts"
+      ? `https://www.youtube.com/shorts/${v.id}`
+      : `https://www.youtube.com/watch?v=${v.id}`;
+    return `
+      <a class="vid-card" href="${url}" target="_blank" rel="noopener">
+        <div class="vid-thumb">
+          <img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="${v.title}" loading="lazy">
+          <span class="vid-kind">${v.kind}</span>
+        </div>
+        <div class="vid-body">
+          <div>
+            <span class="cat-pill ${m.cls}">${m.label}</span>
+            <div class="vid-title">${v.title}</div>
+          </div>
+          <div class="vid-cta">시청하기 ›</div>
+        </div>
+      </a>`;
+  }).join("");
+}
+
+document.getElementById("tabs").addEventListener("click", e => {
+  const btn = e.target.closest(".tab");
+  if (!btn) return;
+  activeCat = btn.dataset.cat;
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("active", b === btn));
+  render();
+});
+qEl.addEventListener("input", render);
+render();
+</script>
+</body>
+</html>
